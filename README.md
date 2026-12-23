@@ -40,7 +40,7 @@ projeto/
 
 1. Descarrega ou clona este repositório:
    ```bash
-   git clone URL_DO_REPOSITORIO
+   git clone https://github.com/rubensanfern-boop/Creative-Agency-Website.git
    ```
 2. Abre a pasta do projeto no VS Code ou noutro editor.
 3. Abre o ficheiro `index.html` no navegador.
